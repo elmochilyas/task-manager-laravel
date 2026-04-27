@@ -44,6 +44,24 @@ class CategorySeeder extends Seeder {
                 'created_at' => now(),
                 'updated_at' => now(),
             ],
+            [
+                'name' => 'Health',
+                'description' => 'Health and fitness activities',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
+            [
+                'name' => 'Finance',
+                'description' => 'Financial planning and management',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
+            [
+                'name' => 'Home',
+                'description' => 'Home maintenance and chores',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
         ]);
     }
 }
